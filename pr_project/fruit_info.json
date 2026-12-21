@@ -1,0 +1,29 @@
+{
+  "Apple": {
+    "name": "Apple",
+    "calories": "52 Kcal / 100 g",
+    "origin": "Central Asia",
+    "season": "Sep - Nov",
+    "color": "Red / Green",
+    "taste": "Sweet / Tart",
+    "storage": "Refrigerate"
+  },
+  "Banana": {
+    "name": "Banana",
+    "calories": "89 Kcal / 100 g",
+    "origin": "Southeast Asia",
+    "season": "Year-round",
+    "color": "Yellow",
+    "taste": "Sweet",
+    "storage": "Room temperature"
+  },
+  "Orange": {
+    "name": "Orange",
+    "calories": "47 Kcal / 100 g",
+    "origin": "Southeast Asia",
+    "season": "Nov - Mar",
+    "color": "Orange",
+    "taste": "Sweet / Tangy",
+    "storage": "Refrigerate"
+  }
+}
